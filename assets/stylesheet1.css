@@ -1,0 +1,188 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+  }
+  
+  body {
+    height: 100vh;
+    overflow: hidden;
+  }
+  
+  .limiter {
+    width: 100%;
+    height: 100vh;
+  }
+  
+  .container-login100 {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+  }
+  
+  .wrap-login100 {
+    width: 35%;
+    background-color: white;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+  }
+  
+  /* Logo space */
+  .logo-container {
+    position: absolute;
+    top: 40px;
+    left: 40px;
+    width: 100px;
+    height: 100px;
+    /* This is where you'll set your logo image */
+  }
+  
+  .login100-form-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 30px;
+    margin-top: 60px; /* Adding extra margin to accommodate logo */
+    font-weight: bold;
+  }
+  
+  .login100-form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .wrap-input100 {
+    position: relative;
+    margin-bottom: 15px;
+  }
+  
+  .input100 {
+    width: 100%;
+    background-color: #ededed;
+    border: none;
+    border-radius: 4px;
+    padding: 15px;
+    font-size: 14px;
+    color: #333;
+  }
+  
+  .input100:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(220, 0, 0, 0.3);
+  }
+  
+  .input100::placeholder {
+    color: #777;
+    font-size: 12px;
+  }
+  
+  .focus-input100 {
+    display: none; /* Hide the original icons */
+  }
+  
+  .container-login100-form-btn {
+    margin-top: 10px;
+  }
+  
+  .login100-form-btn {
+    width: 100%;
+    background-color: #d60000;
+    color: #fff;
+    padding: 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+    text-transform: uppercase;
+  }
+  
+  .login100-form-btn:hover {
+    background-color: #b20000;
+  }
+  
+  /* Background image for the right side */
+  .container-login100::after {
+    content: '';
+    width: 65%;
+    height: 100%;
+    background-image: url('new_station.png');
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    right: 0;
+    top: 0;
+    z-index: -1;
+  }
+  
+  /* Media query for mobile devices */
+  @media (max-width: 768px) {
+    .wrap-login100 {
+      width: 100%;
+      height: 100%;
+    }
+    
+    .container-login100::after {
+      display: none;
+    }
+  }
+  
+  /* Remove the "Stay signed in" checkbox */
+  .login100-form::after {
+    display: none;
+  }
+  
+  .login100-form::before {
+    display: none;
+  }
+  
+  /* Remove the footer links */
+  .wrap-login100::after {
+    display: none;
+  }
+  
+  /* Remove the version number */
+  .container-login100::before {
+    display: none;
+  }
+  
+  /* And adjust this to create space */
+  .login100-form-title {
+    margin-top: 60px; /* Add this to create space for the logo */
+  }
+
+.logo-header {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    top: 60px;
+    left: 40px;
+}
+
+.logo-image {
+    width: 120px; /* Adjust as needed */
+    height: auto;
+    margin-right: 20px;
+    padding-top: 10px;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.main-title {
+    font-size: 45px;
+    font-weight: bold;
+    color: #d60000;
+}
+
+.sub-title {
+    font-size: 27px;
+    color: #555;
+    font-style: italic;
+}
